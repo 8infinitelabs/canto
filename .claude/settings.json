@@ -1,0 +1,6 @@
+{
+  "model": "opus[1m]",
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5"
+  }
+}
